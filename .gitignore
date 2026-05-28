@@ -34,6 +34,12 @@ Thumbs.db
 *.swp
 *.swo
 
+# ── Author-private working files (not in repo) ──────────────────────────────
+# Final report drafts and submission Word files live locally only.
+results/final/
+Manuscript.docx
+Email.docx
+
 # ── Local copies of copyrighted material (do NOT commit) ────────────────────
 26 Artificial intelligence tools expand scientists*.pdf
 matters arising.pdf

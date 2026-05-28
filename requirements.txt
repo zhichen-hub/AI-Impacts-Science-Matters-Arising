@@ -1,0 +1,20 @@
+# Core scientific stack
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.3
+statsmodels>=0.14
+patsy>=0.5
+matplotlib>=3.7
+
+# OpenAlex API access
+requests>=2.31
+
+# Transformer embeddings (SPECTER2, SciBERT)
+# Used only by scripts/04_build_ke_embeddings.py and scripts/09_build_citing_work_embeddings.py
+# under the --run-models flag. Skip if you only re-use pre-computed L2-normalised arrays.
+torch>=2.0
+transformers>=4.36
+adapters>=0.2          # required to load SPECTER2 adapters from allenai/specter2_base
+
+# Python 3.10+ recommended.

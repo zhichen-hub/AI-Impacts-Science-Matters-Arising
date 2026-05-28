@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "created_at": "2026-05-20T04:21:21.873418+00:00",
+  "n_focals_tested": 1292,
+  "n_wilcoxon_rows": 8,
+  "n_curve_rows": 48,
+  "B": 500,
+  "R_curve": 200,
+  "sample_sizes": [
+    1000,
+    10000,
+    100000,
+    1000000
+  ],
+  "has_memo_equal_n": true,
+  "has_memo_min_curve": true
+}

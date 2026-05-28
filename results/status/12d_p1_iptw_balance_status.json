@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "created_at": "2026-05-21T04:48:07.866425+00:00",
+  "n_total": 3391,
+  "n_ai": 1819,
+  "n_non": 1572,
+  "n_kept_after_trim": 2993,
+  "n_pairs_nn": 1819,
+  "max_abs_smd_iptw_before": 0.8570321497885443,
+  "max_abs_smd_iptw_after": 0.06578667723782482,
+  "max_abs_smd_nn_full": 0.8570321497885443,
+  "max_abs_smd_nn_matched": 0.09170926639744234,
+  "ess_iptw_ai_frac_of_raw": 0.5652986009831018,
+  "ess_iptw_non_frac_of_raw": 0.684630831583217
+}

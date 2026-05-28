@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "created_at": "2026-05-21T04:45:52.822610+00:00",
+  "n_focals_used": 3391,
+  "n_ai": 1819,
+  "n_non": 1572,
+  "models": [
+    "S1_quasi_binomial_M3",
+    "S2_fractional_logit",
+    "S3_ols_logit_eg"
+  ],
+  "ai_coef_estimates": {
+    "S1_quasi_binomial_M3": 0.009424111354194024,
+    "S2_fractional_logit": -0.30155586272618123,
+    "S3_ols_logit_eg": -0.23888659152470018
+  }
+}

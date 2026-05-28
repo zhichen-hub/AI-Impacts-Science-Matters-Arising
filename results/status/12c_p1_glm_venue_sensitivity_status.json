@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "created_at": "2026-05-21T04:46:06.348604+00:00",
+  "n_focals_total": 3391,
+  "n_ai": 1819,
+  "n_non": 1572,
+  "n_large_venues": 127,
+  "vk_min_focals": 5,
+  "models": [
+    "M3_stratum",
+    "M4_venue_key",
+    "M4b_venue_strict"
+  ],
+  "ai_coef_estimates": {
+    "M3_stratum": 0.009424111354194024,
+    "M4_venue_key": -0.11118217500413792,
+    "M4b_venue_strict": -0.36541579020099996
+  },
+  "ai_or_estimates": {
+    "M3_stratum": 1.0094686581195262,
+    "M4_venue_key": 0.8947757283083336,
+    "M4b_venue_strict": 0.693908070711537
+  },
+  "quasi_dispersion": {
+    "S1_quasi_binomial_M3_stratum": 54.023055319724946,
+    "S1_quasi_binomial_M4_venue_key": 43.595933812908854
+  },
+  "quasi_p_value_scaled": {
+    "S1_quasi_binomial_M3_stratum": 0.9884091993826529,
+    "S1_quasi_binomial_M4_venue_key": 0.861523697146962
+  }
+}

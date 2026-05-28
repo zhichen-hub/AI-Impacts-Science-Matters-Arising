@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "created_at": "2026-05-20T04:00:13.535938+00:00",
+  "n_focals_used": 3391,
+  "n_models_main": 3,
+  "n_era_models": 2,
+  "raw_pct": -39.4878395323829,
+  "matched_pct": -24.59612904839076,
+  "iptw_pct": -23.39774152051188,
+  "glm_OR": 1.0094686581195262
+}

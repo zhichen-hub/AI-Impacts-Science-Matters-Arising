@@ -1,0 +1,8 @@
+{
+  "status": "completed",
+  "created_at": "2026-05-20T07:03:13.676825+00:00",
+  "stratified_rows": 12,
+  "stratified_bins_compared": 5,
+  "stratified_bins_trimmed": 5,
+  "incident_degree_rows": 25
+}

@@ -1,0 +1,169 @@
+{
+  "created_at": "2026-05-21T07:29:16.755238+00:00",
+  "pkl_inventory": {
+    "paper_info": {
+      "exists": true,
+      "size_bytes": 5509259660,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\raw\\paper_info.pkl"
+    },
+    "venue_info": {
+      "exists": true,
+      "size_bytes": 8736014,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\raw\\venue_info.pkl"
+    },
+    "sampling_frame": {
+      "exists": true,
+      "size_bytes": 5672750135,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\sampling_frame_2010_2024.pkl"
+    },
+    "ke_pair_complete": {
+      "exists": true,
+      "size_bytes": 65536645,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\processed\\ke_sample_pair_complete.pkl"
+    },
+    "eg_openalex_cache": {
+      "exists": true,
+      "size_bytes": 488459836,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\openalex_cache.pkl"
+    },
+    "eg_focal_sample": {
+      "exists": true,
+      "size_bytes": 481922,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\processed\\eg_focal_sample.pkl"
+    },
+    "eg_focal_citing_edges": {
+      "exists": true,
+      "size_bytes": 487371261,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\eg_focal_citing_edges.pkl"
+    },
+    "eg_unique_citing_works": {
+      "exists": true,
+      "size_bytes": 442238992,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\eg_unique_citing_works.pkl"
+    },
+    "eg_per_focal": {
+      "exists": true,
+      "size_bytes": 478044,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\processed\\eg_per_focal.pkl"
+    },
+    "eg_outdeg_per_citing": {
+      "exists": true,
+      "size_bytes": 9803768,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\processed\\eg_outdeg_per_citing.pkl"
+    },
+    "ke_openalex_cache": {
+      "exists": true,
+      "size_bytes": 15390907,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\ke_openalex_text_cache.pkl"
+    }
+  },
+  "optional_inventory": {
+    "engaged_disengaged_pairs": {
+      "exists": true,
+      "size_bytes": 1412964096,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\processed\\engaged_disengaged_pairs.pkl"
+    },
+    "citing_embed_index": {
+      "exists": true,
+      "size_bytes": 3535059,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\processed\\citing_work_embedding_index.csv"
+    }
+  },
+  "shared_input_inventory": {
+    "method_terms": {
+      "exists": true,
+      "size_bytes": 41692,
+      "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\raw\\method_terms.csv"
+    }
+  },
+  "embedding_inventory": {
+    "ke": {
+      "specter2": {
+        "exists": true,
+        "size_bytes": 31291520,
+        "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\ke_embeddings_specter2_l2.npy",
+        "shape": [
+          10186,
+          768
+        ]
+      },
+      "scibert": {
+        "exists": true,
+        "size_bytes": 31291520,
+        "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\ke_embeddings_scibert_l2.npy",
+        "shape": [
+          10186,
+          768
+        ]
+      },
+      "specter2_masked": {
+        "exists": true,
+        "size_bytes": 31291520,
+        "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\ke_embeddings_specter2_masked_l2.npy",
+        "shape": [
+          10186,
+          768
+        ]
+      },
+      "scibert_masked": {
+        "exists": true,
+        "size_bytes": 31291520,
+        "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\ke_embeddings_scibert_masked_l2.npy",
+        "shape": [
+          10186,
+          768
+        ]
+      }
+    },
+    "citing": {
+      "specter2": {
+        "exists": true,
+        "size_bytes": 589556864,
+        "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\citing_embeddings_specter2_l2.npy",
+        "shape": [
+          191913,
+          768
+        ]
+      },
+      "scibert": {
+        "exists": true,
+        "size_bytes": 589556864,
+        "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\citing_embeddings_scibert_l2.npy",
+        "shape": [
+          191913,
+          768
+        ]
+      },
+      "specter2_masked": {
+        "exists": true,
+        "size_bytes": 589556864,
+        "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\citing_embeddings_specter2_masked_l2.npy",
+        "shape": [
+          191913,
+          768
+        ]
+      },
+      "scibert_masked": {
+        "exists": true,
+        "size_bytes": 589556864,
+        "path": "C:\\Users\\guozc\\Desktop\\AI_Knowledge_Extent_Engagement_Analysis\\ai-focus-matters-arising2\\data\\interim\\citing_embeddings_scibert_masked_l2.npy",
+        "shape": [
+          191913,
+          768
+        ]
+      }
+    }
+  },
+  "expected_shapes": {
+    "ke": [
+      10186,
+      768
+    ],
+    "citing": [
+      191913,
+      768
+    ]
+  },
+  "issues": [],
+  "status": "ok"
+}

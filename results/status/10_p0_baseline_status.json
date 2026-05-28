@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "created_at": "2026-05-20T03:59:53.436902+00:00",
+  "ke_variants_evaluated": [
+    "specter2",
+    "scibert",
+    "specter2_masked",
+    "scibert_masked"
+  ],
+  "eg_focal_count": 3982,
+  "eg_pairwise_summary": {
+    "mean_eg_ai": 0.05310338525915698,
+    "mean_eg_nonai": 0.0774956088693751,
+    "ai_minus_nonai": -0.024392223610218117,
+    "pct_diff_vs_nonai": -31.4756203171887
+  },
+  "is_source_data_replication": false,
+  "approximation_note": "P0 uses paper_info.pkl-derived AI labels (AIProb threshold 0.80/0.05), the existing KE pair-complete sample (5,093 pairs), and the 600-focal citing edges. Magnitudes do not match paper #26's reported 4.63% (KE) or 22% (EG)."
+}

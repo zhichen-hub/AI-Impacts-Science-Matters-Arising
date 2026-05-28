@@ -1,0 +1,45 @@
+# ── Raw inputs from authors' Zenodo (doi:10.5281/zenodo.15779090) ───────────
+# These are the authors' own published dataset; do NOT re-upload.
+data/raw/paper_info.pkl
+data/raw/venue_info.pkl
+
+# ── Large intermediate data (host on our Zenodo deposit) ────────────────────
+data/interim/
+data/processed/engaged_disengaged_pairs.pkl
+data/processed/ke_sample_pair_complete.pkl
+data/processed/eg_outdeg_per_citing.pkl
+
+# all .npy embedding arrays (each 30 MB - 563 MB)
+*.npy
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ── Tooling / IDE / OS ──────────────────────────────────────────────────────
+.idea/
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── Local copies of copyrighted material (do NOT commit) ────────────────────
+26 Artificial intelligence tools expand scientists*.pdf
+matters arising.pdf
+
+# ── Logs and tmp ────────────────────────────────────────────────────────────
+*.log
+*.tmp
+tmp/
+.cache/

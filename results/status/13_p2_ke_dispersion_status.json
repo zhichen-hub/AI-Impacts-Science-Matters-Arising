@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "created_at": "2026-05-20T08:48:22.551417+00:00",
+  "variants_evaluated": [
+    "specter2",
+    "scibert",
+    "specter2_masked",
+    "scibert_masked"
+  ],
+  "trim_rows": 16,
+  "model_compare_rows": 28,
+  "ci_rows": 20,
+  "ci_n_boot": 1000
+}

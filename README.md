@@ -13,7 +13,6 @@ The Matters Arising re-analyses three quantitative claims of the original paper 
 2. **Knowledge extent (KE).** The "diameter" in the original paper is in fact a maximum radius; the true geometric diameter widens the SPECTER2 gap to -8.7%, but the same metric on SciBERT (text-only) attenuates to -1.9%.
 3. **Minimum distance.** The original 76.51% "closest disengaged closer than closest engaged" comparison is dominated by a ~75x pool-size asymmetry; under a focal-level equal-n bootstrap (B = 500) the direction **inverts** (paired Wilcoxon p ~ 1e-84).
 
-The full manuscript and bilingual companion report are under [`results/final/`](results/final/).
 
 ---
 
@@ -75,7 +74,7 @@ pip install -r requirements.txt
 #    (a) authors' dataset: download paper_info.pkl and venue_info.pkl from
 #        https://doi.org/10.5281/zenodo.15779090 -> data/raw/
 #    (b) our generated intermediates (sampling frame, embedding arrays,
-#        edge caches): download from our Zenodo deposit <ZENODO_DOI>
+#        edge caches): download from our Zenodo deposit <https://doi.org/10.5281/zenodo.20408362>
 #        (see data/README.md for the file manifest)
 
 # 4. validate inputs
@@ -131,11 +130,6 @@ This re-analysis uses the **authors' own published dataset** as input:
 
 Code lives in this GitHub repository. Generated intermediates (sampling frame, embedding arrays, citing-work edge caches) are archived on a separate **Zenodo** deposit with its own DOI (see [`data/README.md`](data/README.md) for the manifest and reproducibility tiers). All OpenAlex enrichment uses snapshots dated **April 2026**.
 
-## Citation
-
-If you use this code, please cite via [`CITATION.cff`](CITATION.cff) or as:
-
-> Guo, Z. *AI-Impacts-Science-Matters-Arising* (2026). GitHub: https://github.com/zhichen-hub/AI-Impacts-Science-Matters-Arising
 
 ## License
 
